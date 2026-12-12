@@ -1,0 +1,67 @@
+{
+  "00768_02152_03536_mask.nrrd": {
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/volumetric-instance-labels/instance-labels-harmonized/00768_02152_03536/00768_02152_03536_mask.nrrd",
+    "sha256": "9bf0863995c711cab4d2514b9b2fd4fd953514e17fe343970fc4fc1667ae50a3",
+    "bytes": 857870
+  },
+  "01744_02000_04048_mask.nrrd": {
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/volumetric-instance-labels/instance-labels-harmonized/01744_02000_04048/01744_02000_04048_mask.nrrd",
+    "sha256": "7995d213eef0b3496cb21e951bb8a81b02d72ac7095dfc3fedc8b121850e5bb2",
+    "bytes": 914844
+  },
+  "02000_02256_02256_mask.nrrd": {
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/volumetric-instance-labels/instance-labels-harmonized/02000_02256_02256/02000_02256_02256_mask.nrrd",
+    "sha256": "dee424cbf81acb4b130e72d31c6e1e59bbb0e8383f29fdca03e64eebb22b0cbd",
+    "bytes": 640849
+  },
+  "07376_03024_04048_mask.nrrd": {
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/volumetric-instance-labels/instance-labels-harmonized/07376_03024_04048/07376_03024_04048_mask.nrrd",
+    "sha256": "9eb0b7482a473db43992723d2e87e99d9bfde1551682a1756cdf4c2d85f769c2",
+    "bytes": 743633
+  },
+  "08400_04304_03280_mask.nrrd": {
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/volumetric-instance-labels/instance-labels-harmonized/08400_04304_03280/08400_04304_03280_mask.nrrd",
+    "sha256": "5228ab264ad7af435ed760ed744b0bae0a19f95ccc008c9aded47c02747d28b4",
+    "bytes": 775347
+  },
+  "09168_02512_02768_mask.nrrd": {
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/volumetric-instance-labels/instance-labels-harmonized/09168_02512_02768/09168_02512_02768_mask.nrrd",
+    "sha256": "1b808d95e661752737152b7f3b9cc55f20d46fa4612da56d045c6aae167f860f",
+    "bytes": 673385
+  },
+  "10192_02768_02512_mask.nrrd": {
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/volumetric-instance-labels/instance-labels-harmonized/10192_02768_02512/10192_02768_02512_mask.nrrd",
+    "sha256": "f7a0a921595d58d6386ad6c6bfea98743ed163c7cb5da67c8bf7d243661543d0",
+    "bytes": 669619
+  },
+  "10448_04048_03280_mask.nrrd": {
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/volumetric-instance-labels/instance-labels-harmonized/10448_04048_03280/10448_04048_03280_mask.nrrd",
+    "sha256": "f97b03204c09c8a8daeebd5a7f9242d6ca864b28ce5e50924d0894d3e3e3d13a",
+    "bytes": 768509
+  },
+  "01744_02000_04048_volume.nrrd": {
+    "url": "https://dl.ash2txt.org/full-scrolls/Scroll1/PHercParis4.volpkg/volumetric-instance-labels/instance-labels-harmonized/01744_02000_04048/01744_02000_04048_volume.nrrd",
+    "sha256": "4490b754ead7c95cbd0d282c88ba3a546201804e570ca61288aca66b4e368d20",
+    "bytes": 15382522
+  },
+  "patch/x.tif": {
+    "url": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/0003_fill_sel_20260512_105100_10/x.tif",
+    "sha256": "593dbe75a657cacd27b57c2c8a44bc87a3a7b6642d8cd95c9db2ab495f0ef89e",
+    "bytes": 9962
+  },
+  "patch/y.tif": {
+    "url": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/0003_fill_sel_20260512_105100_10/y.tif",
+    "sha256": "5be8a1bf8840c835164081b0dfadec04c667338ad295d06e22bf5bd5cbb61b3b",
+    "bytes": 9962
+  },
+  "patch/z.tif": {
+    "url": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/0003_fill_sel_20260512_105100_10/z.tif",
+    "sha256": "2c2844ad51cb9502abd805e7a47cfb07f17090c471d7702f479247dae8c29e8e",
+    "bytes": 9962
+  },
+  "patch/meta.json": {
+    "url": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/0003_fill_sel_20260512_105100_10/meta.json",
+    "sha256": "2d85ab7e7a83cae45e3a1b4db530ad6239f3e816c09569d18aa09701dd753776",
+    "bytes": 554
+  }
+}

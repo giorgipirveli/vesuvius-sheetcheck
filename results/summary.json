@@ -1,0 +1,122 @@
+[
+  {
+    "step": 4,
+    "method": "random",
+    "windows": 224830,
+    "switches": 3243,
+    "review": 11239,
+    "expected_hits": 162.1106526841306,
+    "precision": 0.014423939201364054,
+    "recall": 0.04998786700096534
+  },
+  {
+    "step": 4,
+    "method": "length",
+    "windows": 224830,
+    "switches": 3243,
+    "review": 11239,
+    "expected_hits": 918.896732891787,
+    "precision": 0.08175965236157906,
+    "recall": 0.2833477437224135
+  },
+  {
+    "step": 4,
+    "method": "angle",
+    "windows": 224830,
+    "switches": 3243,
+    "review": 11239,
+    "expected_hits": 1089.6155660377358,
+    "precision": 0.09694951205959033,
+    "recall": 0.33598999877821023
+  },
+  {
+    "step": 4,
+    "method": "tangent",
+    "windows": 224830,
+    "switches": 3243,
+    "review": 11239,
+    "expected_hits": 1207.5840307840308,
+    "precision": 0.10744586091147174,
+    "recall": 0.3723663369670154
+  },
+  {
+    "step": 8,
+    "method": "random",
+    "windows": 227525,
+    "switches": 10366,
+    "review": 11373,
+    "expected_hits": 518.1674719408468,
+    "precision": 0.04556119510602715,
+    "recall": 0.04998721512066822
+  },
+  {
+    "step": 8,
+    "method": "length",
+    "windows": 227525,
+    "switches": 10366,
+    "review": 11373,
+    "expected_hits": 2558.547462842323,
+    "precision": 0.22496680408355957,
+    "recall": 0.24682109423522314
+  },
+  {
+    "step": 8,
+    "method": "angle",
+    "windows": 227525,
+    "switches": 10366,
+    "review": 11373,
+    "expected_hits": 3023.4,
+    "precision": 0.26584014771828013,
+    "recall": 0.29166505884622806
+  },
+  {
+    "step": 8,
+    "method": "tangent",
+    "windows": 227525,
+    "switches": 10366,
+    "review": 11373,
+    "expected_hits": 3437.6666666666665,
+    "precision": 0.30226559981242124,
+    "recall": 0.3316290436684031
+  },
+  {
+    "step": 12,
+    "method": "random",
+    "windows": 228437,
+    "switches": 22434,
+    "review": 11417,
+    "expected_hits": 1121.2280679192886,
+    "precision": 0.09820689041948748,
+    "recall": 0.04997896353389002
+  },
+  {
+    "step": 12,
+    "method": "length",
+    "windows": 228437,
+    "switches": 22434,
+    "review": 11417,
+    "expected_hits": 4227.532348381709,
+    "precision": 0.37028399302633874,
+    "recall": 0.18844309300087855
+  },
+  {
+    "step": 12,
+    "method": "angle",
+    "windows": 228437,
+    "switches": 22434,
+    "review": 11417,
+    "expected_hits": 5254.041666666667,
+    "precision": 0.4601945928586027,
+    "recall": 0.23419994948144188
+  },
+  {
+    "step": 12,
+    "method": "tangent",
+    "windows": 228437,
+    "switches": 22434,
+    "review": 11417,
+    "expected_hits": 5873.0,
+    "precision": 0.5144083384426732,
+    "recall": 0.2617901399661228
+  }
+]

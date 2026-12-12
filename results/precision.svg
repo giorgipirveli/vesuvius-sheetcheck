@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 324" role="img">
+<title>Precision at a five percent review budget by sampling interval</title>
+<rect width="900" height="324" fill="#f4f6f3" rx="14"/>
+<g fill="#142f39" font-family="Arial, sans-serif" font-size="16">
+<text x="26" y="38" font-size="22" font-weight="bold">How often did a reviewed link change sheet ID?</text>
+<text x="26" y="65">Top 5% per cube  /  Eight Scroll 1 cubes  /  Nearest-run proxy traces</text>
+<text x="26" y="108" font-weight="bold">Spacing 4 voxels</text>
+<text x="26" y="144">Random</text>
+<rect x="126" y="129" width="2.74" height="18" rx="3" fill="#879da9"/>
+<text x="233" y="144">1.44%</text>
+<text x="26" y="182">Length</text>
+<rect x="126" y="167" width="15.53" height="18" rx="3" fill="#879da9"/>
+<text x="233" y="182">8.18%</text>
+<text x="26" y="220">Angle</text>
+<rect x="126" y="205" width="18.42" height="18" rx="3" fill="#879da9"/>
+<text x="233" y="220">9.69%</text>
+<text x="26" y="258">SheetCheck</text>
+<rect x="126" y="243" width="20.41" height="18" rx="3" fill="#12776e"/>
+<text x="233" y="258">10.74%</text>
+<text x="319" y="108" font-weight="bold">Spacing 8 voxels</text>
+<text x="319" y="144">Random</text>
+<rect x="419" y="129" width="8.66" height="18" rx="3" fill="#879da9"/>
+<text x="526" y="144">4.56%</text>
+<text x="319" y="182">Length</text>
+<rect x="419" y="167" width="42.74" height="18" rx="3" fill="#879da9"/>
+<text x="526" y="182">22.50%</text>
+<text x="319" y="220">Angle</text>
+<rect x="419" y="205" width="50.51" height="18" rx="3" fill="#879da9"/>
+<text x="526" y="220">26.58%</text>
+<text x="319" y="258">SheetCheck</text>
+<rect x="419" y="243" width="57.43" height="18" rx="3" fill="#12776e"/>
+<text x="526" y="258">30.23%</text>
+<text x="612" y="108" font-weight="bold">Spacing 12 voxels</text>
+<text x="612" y="144">Random</text>
+<rect x="712" y="129" width="18.66" height="18" rx="3" fill="#879da9"/>
+<text x="819" y="144">9.82%</text>
+<text x="612" y="182">Length</text>
+<rect x="712" y="167" width="70.35" height="18" rx="3" fill="#879da9"/>
+<text x="819" y="182">37.03%</text>
+<text x="612" y="220">Angle</text>
+<rect x="712" y="205" width="87.44" height="18" rx="3" fill="#879da9"/>
+<text x="819" y="220">46.02%</text>
+<text x="612" y="258">SheetCheck</text>
+<rect x="712" y="243" width="97.74" height="18" rx="3" fill="#12776e"/>
+<text x="819" y="258">51.44%</text>
+<text x="26" y="301" font-size="14">EduceLab-Scrolls  /  Vesuvius Challenge harmonized labels  /  Ties averaged at the review cutoff</text>
+</g></svg>

@@ -1,0 +1,10 @@
+/data/
+/results/*.npz
+/results/*.html
+/results/patch.csv
+/review.csv
+*.obj
+/edited-patch/
+__pycache__/
+*.pyc
+.venv/
